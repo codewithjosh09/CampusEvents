@@ -47,15 +47,15 @@ public class MainActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
-        Button btnWebsite = findViewById(R.id.btnWebsite);
+//        Button btnWebsite = findViewById(R.id.btnWebsite);
 //        Button btnDial = findViewById(R.id.btnDial);
 //        Button btnShare = findViewById(R.id.btnShare);
 //
 //        // 2) IMPLICIT INTENT: open a web page in any browser
-        btnWebsite.setOnClickListener(v -> {
-            Intent web = new Intent(Intent.ACTION_VIEW, Uri.parse("https://www.android.com"));
-            startSafely(web);
-        });
+//        btnWebsite.setOnClickListener(v -> {
+//            Intent web = new Intent(Intent.ACTION_VIEW, Uri.parse("https://www.android.com"));
+//            startSafely(web);
+//        });
 //
 //        // 3) IMPLICIT INTENT: open the dialer with a number filled in
 //        btnDial.setOnClickListener(v -> {
